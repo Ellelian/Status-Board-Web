@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T17:41:12.722Z",
+  "generatedAt": "2026-11-28T22:57:22.397Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-11-28T17:41:12.722Z"
+      "checkedAt": "2026-11-28T22:57:22.397Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "checkedAt": "2026-11-28T17:41:12.722Z"
+      "title": "Elevated error rates on subset of R2 requests",
+      "checkedAt": "2026-11-28T22:57:22.397Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-11-28T17:41:12.722Z"
+      "checkedAt": "2026-11-28T22:57:22.397Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-11-28T17:41:12.722Z"
+      "checkedAt": "2026-11-28T22:57:22.397Z"
     }
   }
 }

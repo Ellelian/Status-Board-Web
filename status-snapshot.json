@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T17:14:51.398Z",
+  "generatedAt": "2026-12-04T09:11:59.658Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-03T17:14:51.398Z"
+      "checkedAt": "2026-12-04T09:11:59.658Z"
+    },
+    "new.cloudflarestatus.com": {
+      "level": "minor",
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "checkedAt": "2026-12-04T09:11:59.658Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-03T17:14:51.398Z"
-    },
-    "new.cloudflarestatus.com": {
-      "level": "minor",
-      "title": "Network Performance Issues in Dallas–Fort Worth",
-      "checkedAt": "2026-12-03T17:14:51.398Z"
+      "checkedAt": "2026-12-04T09:11:59.658Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-03T17:14:51.398Z"
+      "checkedAt": "2026-12-04T09:11:59.658Z"
     }
   }
 }

@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T18:01:57.499Z",
+  "generatedAt": "2026-12-05T00:52:03.158Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-04T18:01:57.499Z"
+      "checkedAt": "2026-12-05T00:52:03.158Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Elevated R2 latency for North America region",
-      "checkedAt": "2026-12-04T18:01:57.499Z"
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "checkedAt": "2026-12-05T00:52:03.158Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-04T18:01:57.499Z"
+      "checkedAt": "2026-12-05T00:52:03.158Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-04T18:01:57.499Z"
+      "checkedAt": "2026-12-05T00:52:03.158Z"
     }
   }
 }

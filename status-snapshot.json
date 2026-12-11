@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T15:58:42.430Z",
+  "generatedAt": "2026-12-11T07:59:45.232Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-10T15:58:42.430Z"
+      "checkedAt": "2026-12-11T07:59:45.232Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Increased HTTP Errors in Beirut, Lebanon",
-      "checkedAt": "2026-12-10T15:58:42.430Z"
+      "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+      "checkedAt": "2026-12-11T07:59:45.232Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-10T15:58:42.430Z"
+      "checkedAt": "2026-12-11T07:59:45.232Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-10T15:58:42.430Z"
+      "checkedAt": "2026-12-11T07:59:45.232Z"
     }
   }
 }

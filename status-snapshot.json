@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T18:39:03.086Z",
+  "generatedAt": "2026-12-19T21:41:52.324Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-19T18:39:03.086Z"
+      "checkedAt": "2026-12-19T21:41:52.324Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Incorrect geo location for some Cloudflare WARP users",
-      "checkedAt": "2026-12-19T18:39:03.086Z"
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "checkedAt": "2026-12-19T21:41:52.324Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-19T18:39:03.086Z"
+      "checkedAt": "2026-12-19T21:41:52.324Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-19T18:39:03.086Z"
+      "checkedAt": "2026-12-19T21:41:52.324Z"
     }
   }
 }

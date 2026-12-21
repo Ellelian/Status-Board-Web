@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T01:39:57.587Z",
+  "generatedAt": "2026-12-21T07:55:04.061Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-21T01:39:57.587Z"
+      "checkedAt": "2026-12-21T07:55:04.061Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
       "title": "Incorrect geo location for some Cloudflare WARP users",
-      "checkedAt": "2026-12-21T01:39:57.587Z"
+      "checkedAt": "2026-12-21T07:55:04.061Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-21T01:39:57.587Z"
+      "checkedAt": "2026-12-21T07:55:04.061Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-21T01:39:57.587Z"
+      "checkedAt": "2026-12-21T07:55:04.061Z"
     }
   }
 }

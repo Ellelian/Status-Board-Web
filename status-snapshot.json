@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T03:40:57.492Z",
+  "generatedAt": "2026-12-23T10:56:59.287Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-23T03:40:57.492Z"
+      "checkedAt": "2026-12-23T10:56:59.287Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Increased latency and cache purge delays in London, UK",
-      "checkedAt": "2026-12-23T03:40:57.492Z"
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "checkedAt": "2026-12-23T10:56:59.287Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-23T03:40:57.492Z"
+      "checkedAt": "2026-12-23T10:56:59.287Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-23T03:40:57.492Z"
+      "checkedAt": "2026-12-23T10:56:59.287Z"
     }
   }
 }

@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T02:47:17.592Z",
+  "generatedAt": "2026-12-24T09:30:28.267Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-24T02:47:17.592Z"
-    },
-    "new.cloudflarestatus.com": {
-      "level": "minor",
-      "title": "Incorrect geo location for some Cloudflare WARP users",
-      "checkedAt": "2026-12-24T02:47:17.592Z"
+      "checkedAt": "2026-12-24T09:30:28.267Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-24T02:47:17.592Z"
+      "checkedAt": "2026-12-24T09:30:28.267Z"
+    },
+    "new.cloudflarestatus.com": {
+      "level": "minor",
+      "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "checkedAt": "2026-12-24T09:30:28.267Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-24T02:47:17.592Z"
+      "checkedAt": "2026-12-24T09:30:28.267Z"
     }
   }
 }

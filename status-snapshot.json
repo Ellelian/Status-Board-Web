@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T23:34:20.472Z",
+  "generatedAt": "2026-12-28T03:15:25.462Z",
   "services": {
     "status.pipedrive.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-27T23:34:20.472Z"
+      "checkedAt": "2026-12-28T03:15:25.462Z"
     },
     "new.cloudflarestatus.com": {
       "level": "minor",
-      "title": "Issue with Cloudflare Streams additional-audio-track",
-      "checkedAt": "2026-12-27T23:34:20.472Z"
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "checkedAt": "2026-12-28T03:15:25.462Z"
     },
     "www.calendlystatus.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-27T23:34:20.472Z"
+      "checkedAt": "2026-12-28T03:15:25.462Z"
     },
     "status.passcreator.com": {
       "level": "ok",
       "title": "",
-      "checkedAt": "2026-12-27T23:34:20.472Z"
+      "checkedAt": "2026-12-28T03:15:25.462Z"
     }
   }
 }
